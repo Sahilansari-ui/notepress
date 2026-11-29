@@ -2,11 +2,7 @@ name: Telegram 3x Daily Autopilot
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 3 * * *'
-    - cron: '30 8 * * *'
-    - cron: '30 14 * * *'
-
+  
 jobs:
   post-to-telegram:
     runs-on: ubuntu-latest
