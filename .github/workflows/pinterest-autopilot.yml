@@ -1,8 +1,7 @@
 name: Pinterest RSS & Pins Autopilot
 
 on:
-  workflow_dispatch:
-  
+  workflow_dispatch: 
   push:
     paths:
       - 'generate_pins.py'
