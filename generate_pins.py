@@ -140,7 +140,7 @@ for offset in range(days_count):
 
         page_url = f"{BASE_URL}/pages/{slug}.html?utm_source=pinterest&pin={d_str}_{slot + 1}"
         img_url = f"{BASE_URL}/pins/{filename}"
-        pub_dt = format_datetime(datetime(d.year, d.month, d.day, 3 + slot * 5, 0, 0, tzinfo=timezone.utc))
+        pub_dt = format_datetime(datetime(d.year, d.month, d.day, 10 + slot * 10, 0, tzinfo=timezone.utc))
         desc = (
             f"{headline}. {stat_line}. Free online tool by {BRAND_NAME} (NotePress Pro) for NEET, JEE, "
             f"PW, Allen, Unacademy, SSC & UPSC students to print dark board notes at 80% lower cost."
