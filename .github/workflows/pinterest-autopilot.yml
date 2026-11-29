@@ -2,8 +2,7 @@ name: Pinterest RSS & Pins Autopilot
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 1 * * *'
+  
   push:
     paths:
       - 'generate_pins.py'
