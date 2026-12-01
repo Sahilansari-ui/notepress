@@ -1,10 +1,13 @@
-name: Telegram 3x Daily Autopilot
+name: Telegram & Pinterest 3x Daily Autopilot
 
 on:
   workflow_dispatch:
-  
+
+permissions:
+  contents: write
+
 jobs:
-  post-to-telegram:
+  autopost-all:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
@@ -15,8 +18,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Send Autopilot Post
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: Build Fresh Visual & Metadata
+        run: python telegram_autopost.py --build
+
+      - name: Commit & Push Fresh Pin Image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pins last_post.json
+          git diff --cached --quiet || git commit -m "Autopilot: publish fresh visual pin"
+          git push
+
+      - name: Send Telegram Photo & Trigger Make.com Pinterest
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python telegram_autopost.py
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        run: python telegram_autopost.py --publish
