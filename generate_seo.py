@@ -131,6 +131,10 @@ def build_page(idx, slug, title, tag, desc):
 
   <footer class="border-t border-slate-800 py-5 text-center text-xs text-slate-500">
     NotePress Pro • Free Student Study Tool • Updated {today_iso}
+    <div style="margin:20px 0;text-align:center;">
+  <!-- <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/92cb693e2ae158b574c618b404f75177"></script>
+<div id="container-92cb693e2ae158b574c618b404f75177"></div> -->
+</div>
   </footer>
 
   <script type="application/ld+json">
