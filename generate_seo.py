@@ -129,12 +129,16 @@ def build_page(idx, slug, title, tag, desc):
     </section>
   </main>
 
-  <footer class="border-t border-slate-800 py-5 text-center text-xs text-slate-500">
-    NotePress Pro • Free Student Study Tool • Updated {today_iso}
-    <div style="margin:20px 0;text-align:center;">
-  <!-- <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/92cb693e2ae158b574c618b404f75177"></script>
-<div id="container-92cb693e2ae158b574c618b404f75177"></div> -->
-</div>
+  <div style="margin:20px auto;max-width:780px;text-align:center;padding:0 16px;">
+    <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/92cb693e2ae158b574c618b404f75177"></script>
+    <div id="container-92cb693e2ae158b574c618b404f75177"></div>
+  </div>
+
+  <footer class="border-t border-slate-800 py-6 px-4 text-center text-xs text-slate-500 space-y-2">
+    <p class="text-slate-400">NotePress Pro &bull; By Reb ToolBox &bull; Free Student Study Tool &bull; Updated {today_iso}</p>
+    <p class="max-w-3xl mx-auto text-[11px] text-slate-500">
+      100% Client-Side Browser Tool: Your PDFs never leave your device and are never uploaded or stored on any server. Independent study utility &mdash; not affiliated with any coaching institute or government body.
+    </p>
   </footer>
 
   <script type="application/ld+json">
