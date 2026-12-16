@@ -203,6 +203,7 @@ hub_html = f"""<!DOCTYPE html>
       {"".join(directory_cards)}
     </div>
   </main>
+  <script src="https://sahilansari-ui.github.io/share-widget.js" defer></script>
 </body>
 </html>
 """
