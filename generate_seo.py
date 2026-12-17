@@ -63,7 +63,7 @@ def build_page(idx, slug, title, tag, desc):
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(title)} — NotePress Pro (Free)</title>
+  <title>{html.escape(title)} — NotePress Pro (Free)2027</title>
   <meta name="description" content="{html.escape(desc)}" />
   <link rel="canonical" href="{page_url}" />
   <link rel="manifest" href="../manifest.json" />
@@ -182,7 +182,7 @@ hub_html = f"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>All Exam & Coaching PDF Print Guides — NotePress Pro</title>
+  <title>All Exam & Coaching PDF Print Guides — NotePress Pro 2027</title>
   <meta name="description" content="Browse 30+ free guides to convert PW, Allen, Unacademy, NEET, JEE, SSC, and UPSC dark blackboard PDFs into readable white A4 printables." />
   <link rel="canonical" href="{BASE_URL}/pages/" />
   <script src="https://cdn.tailwindcss.com"></script>
